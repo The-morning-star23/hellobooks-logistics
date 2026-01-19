@@ -1,8 +1,3 @@
-src/
-npm install
-npm run dev
-npm run build
-
 # HelloBooks AI – Logistics Accounting Extension
 
 ## Front-End Developer Internship Assignment
